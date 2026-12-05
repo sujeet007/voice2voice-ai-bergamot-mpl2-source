@@ -1,0 +1,26 @@
+VOICE2VOICE AI — BERGAMOT CORRESPONDING SOURCE ATTRIBUTION NOTICES
+======================================================================
+
+Primary Library:
+- libbergamot_bridge.so (mozilla/translations inference @ 69c16b73f5e907466799d79e14b8df2241479c41 + PATCHES.md)
+  License: Mozilla Public License Version 2.0 (MPL-2.0, see LICENSE)
+
+Built/Linked Third-Party Subcomponents inside bergamot/inference:
+- marian-fork (MIT License)
+- intgemm (MIT License)
+- ssplit-cpp C++ / CMake (Apache License 2.0; LGPL-2.1 nonbreaking_prefixes excluded at runtime/packaging)
+- pcre2 10.39 (BSD-3-Clause, University of Cambridge)
+- sentencepiece (Apache License 2.0)
+- ruy (Apache License 2.0)
+- simd_utils (BSD-2-Clause)
+- pathie-cpp (BSD-2-Clause)
+- CLI11 1.6 (BSD-3-Clause)
+- cnpy (MIT License)
+- faiss (MIT License)
+- half_float (Chris Maiwald permissive license)
+- mio (MIT License)
+- phf (MIT/Expat License)
+- spdlog (MIT License)
+- yaml-cpp (MIT License)
+- zlib 1.2.11 (zlib License; linked via Android NDK libz)
+- zstr (MIT License)
